@@ -53,11 +53,6 @@ Site em página única, com rolagem suave:
 - Android nativo (Kotlin/Java)
 - ElectronJS (integração local)
 
-**Frontend**
-- React / Next.js
-- TypeScript
-- Tailwind CSS
-
 **Automação & Visão**
 - OpenCV (visão computacional)
 - IoT / sistemas embarcados

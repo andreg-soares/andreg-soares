@@ -20,6 +20,13 @@ Engenheiro de software em Franca-SP. Trabalho com **pagamentos**: captura em Sma
 
 O `payments-laravel` é o back-end do `smartpos-sale`: os dois usam o mesmo contrato.
 
+## Empresa e produtos
+ 
+- **[zenoi](https://zenoi.com.br/)**: software e SaaS para pequenos negócios
+  - **[Provei](https://useprovei.com.br/)**: defesa de lojistas contra chargeback e Pix MED, com IA
+- **[FRC Dynamics](https://frcdynamics.com.br/pt-br)**: drones e robótica para indústria e defesa, sediada em Franca-SP
+  - **[Trazzi](https://trazzi.frcdynamics.com.br/)**: robô para entregas em condomínios e restaurantes
+
 ## Stack
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
